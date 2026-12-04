@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e9dfc8">
+<title>10 Things I Hate About You — Meri Cutu</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Special+Elite&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--paper:#f5efdF;--paper2:#fffaf0;--ink:#292b31;--red:#a33e3b;--blue:#526d85;--line:#a8bfd0;--pink:#d9a9a2;--tape:#dfd09c}
+*{box-sizing:border-box} body{margin:0;background:#b7b0a2;color:var(--ink);font-family:'DM Sans',sans-serif}
+button{font:inherit;cursor:pointer}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#4e4438 0.55px,transparent .55px);background-size:5px 5px}
+.wrap{max-width:1000px;margin:auto;padding:22px 18px 65px}
+.schoolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#f8f0df;font: .8rem 'Special Elite';letter-spacing:.08em}
+.schoolbar span:last-child{font-family:'Caveat';font-size:1.2rem;letter-spacing:0}
+.music{border:1px solid #f5efdf88;background:#f5efdf;color:#34343a;padding:9px 13px;border-radius:2px;font-size:.75rem}
+.sheet{position:relative;background:var(--paper);box-shadow:0 18px 40px #25201a38;margin:24px auto;max-width:820px;min-height:620px;padding:clamp(26px,6vw,65px);overflow:hidden;transform:rotate(-.25deg)}
+.sheet:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0 31px,#9bb4c61c 32px,#9bb4c61c 33px)}
+.sheet:after{content:"";position:absolute;left:45px;top:0;bottom:0;width:1px;background:#c87f7b55}
+.paper-content{position:relative;z-index:1}
+.tape{position:absolute;z-index:2;top:12px;left:50%;width:110px;height:27px;background:#dfd09cae;transform:translateX(-50%) rotate(-2deg)}
+.stamp{position:absolute;right:30px;top:30px;border:1px solid var(--red);color:var(--red);padding:8px 10px;transform:rotate(8deg);font:1rem 'Caveat'}
+.kicker{font:.72rem 'Special Elite';letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+h1{font:500 clamp(3rem,9vw,6.5rem)/.91 'Playfair Display';letter-spacing:-.055em;margin:28px 0 18px;max-width:650px}
+h1 em{color:var(--red)}
+.hand{font:1.65rem 'Caveat';line-height:1.15;color:#665a52}
+.cover-bottom{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-top:100px}
+.cover-bottom .scribble{font:1.6rem 'Caveat';color:var(--red);transform:rotate(-7deg)}
+.primary{background:var(--red);border:0;color:#fff8eb;padding:13px 18px;box-shadow:4px 4px 0 #c8b7a2;border-radius:2px}
+.doodle{position:absolute;font:2.4rem 'Caveat';color:var(--red);opacity:.8}
+.d1{right:12%;top:52%;transform:rotate(12deg)}.d2{left:15%;bottom:20%;transform:rotate(-12deg);color:var(--blue)}
+.hidden{display:none!important}
+.page{display:none}.page.active{display:block;animation:arrive .45s ease both}
+@keyframes arrive{from{opacity:0;transform:translateY(14px) rotate(.3deg)}to{opacity:1;transform:none}}
+.margin-note{position:absolute;left:5px;top:47%;writing-mode:vertical-rl;transform:rotate(180deg);font:1rem 'Caveat';color:#b06a62}
+.pagehead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pagehead .kicker{color:var(--red)}
+.counter{font:1.1rem 'Special Elite';color:#81766d}
+.locker-tag{display:inline-block;border:1px dashed #8d7d70;padding:6px 10px;font:1rem 'Caveat';transform:rotate(-2deg);margin-top:18px;color:#74645a}
+.note{position:relative;max-width:650px;margin:48px auto 24px;background:var(--paper2);padding:30px clamp(20px,5vw,48px) 35px;box-shadow:4px 8px 18px #42372b1c;transform:rotate(-.7deg);border:1px solid #e4d9c6}
+.note:before{content:"";position:absolute;top:-12px;left:43%;width:100px;height:24px;background:var(--tape);opacity:.82;transform:rotate(2deg)}
+.no{font:1.6rem 'Caveat';color:var(--red)}
+.line{font:italic 500 clamp(1.8rem,5vw,3rem)/1.2 'Playfair Display';margin:15px 0 18px}
+.margin-scribble{font:1.35rem 'Caveat';color:var(--blue);text-align:right}
+.teacher-mark{font:1rem 'Caveat';color:var(--red);text-decoration:underline;text-decoration-style:wavy}
+.snapshot{width:min(220px,68%);margin:24px auto 8px;background:#fffdf7;padding:9px 9px 28px;box-shadow:0 7px 16px #30261e24;transform:rotate(2deg);position:relative}
+.snapshot img{display:block;width:100%;height:190px;object-fit:cover;background:#ddd}
+.snapshot figcaption{font:1.15rem 'Caveat';text-align:center;color:#66564e;padding-top:8px}
+.memory-wall{margin:55px auto 28px;max-width:700px}
+.memory-wall h3{font:1.8rem 'Caveat';font-weight:600;color:var(--red);text-align:center}
+.memory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:center}
+.memory-grid figure{margin:0;background:#fffdf7;padding:7px 7px 22px;box-shadow:0 5px 13px #30261e20}
+.memory-grid figure:nth-child(odd){transform:rotate(-3deg)}
+.memory-grid figure:nth-child(even){transform:rotate(3deg)}
+.memory-grid img{width:100%;height:150px;object-fit:cover;display:block}
+.memory-grid figcaption{font:1rem 'Caveat';text-align:center;color:#66564e;padding-top:6px}
+@media(max-width:600px){.memory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.memory-grid img{height:135px}.snapshot img{height:170px}}
+.bottomrow{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:28px}
+.nav{border:1px solid #9b8d7e;background:#f8f1e4;padding:10px 14px;color:var(--ink);border-radius:2px}
+.nav.next{background:var(--red);border-color:var(--red);color:white}
+.dots{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#cbbbaa}
+.dot.on{background:var(--red);transform:scale(1.4)}
+.locker{max-width:520px;margin:28px auto 0;padding:18px;background:linear-gradient(90deg,#7e8790,#a2a9aa 12%,#7d858d 50%,#aab0ae 88%,#707980);border:7px solid #555e66;box-shadow:inset 0 0 20px #3e444a66,0 8px 14px #44372c22;text-align:center;color:#f6edda}
+.locker-note{background:#f6edda;color:#36343a;padding:10px 14px;display:inline-block;font:1.3rem 'Caveat';transform:rotate(-2deg);box-shadow:2px 3px 6px #25201a55}
+.ending{text-align:center;padding-top:20px}
+.ending h2{font:italic 500 clamp(2.3rem,6vw,4.4rem)/1.08 'Playfair Display';max-width:660px;margin:48px auto 22px}
+.ending .hand{font-size:1.8rem}
+.signature{font:2.1rem 'Caveat';color:var(--red);margin:28px}
+.polaroid{width:160px;background:#fffdf7;padding:9px 9px 25px;margin:25px auto;box-shadow:0 7px 16px #30261e24;transform:rotate(4deg)}
+.photo-placeholder{height:125px;background:linear-gradient(145deg,#d6b9a7,#b99b91 55%,#7e7775);display:grid;place-items:center;color:#fff9ef;font:1.1rem 'Caveat';padding:10px}
+.polaroid small{display:block;text-align:center;font:1rem 'Caveat';margin-top:8px;color:#66564e}
+.footer{text-align:center;color:#eee4d2;font: .75rem 'Special Elite';letter-spacing:.1em;margin:20px}
+@media(max-width:600px){.sheet{min-height:650px;padding:30px 23px}.sheet:after{left:27px}.cover-bottom{margin-top:115px;align-items:start;flex-direction:column}.d1{top:58%;right:8%}.note{margin-top:42px}.bottomrow{flex-wrap:wrap}.dots{order:3;width:100%}.stamp{right:18px}.locker{margin-top:35px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="schoolbar"><span>PADUA HIGH · ENGLISH CLASS</span><span>somewhere in the 90s ♡</span><button class="music" id="musicBtn">♫ Play our song</button></div>
+  <audio id="song" src="song.mp3" loop preload="none"></audio>
+
+  <section class="sheet" id="cover">
+    <div class="tape"></div><div class="stamp">DO NOT<br>READ IN CLASS</div>
+    <div class="paper-content">
+      <div class="kicker">A note I probably should've passed you</div>
+      <h1>10 Things<br><em>I Hate</em><br>About You.</h1>
+      <p class="hand">To meri cutu, meri ghonchu, mera babyyy — Jhalak, my favourite distraction.</p>
+      <div class="cover-bottom">
+        <button class="primary" id="open">Unfold the note →</button>
+        <span class="scribble">this is a very serious matter.</span>
+      </div>
+      <div class="doodle d1">♡</div><div class="doodle d2">P.S. i love you</div>
+    </div>
+  </section>
+
+
+  <section class="sheet page" id="photos">
+    <div class="tape"></div>
+    <div class="paper-content">
+      <div class="kicker">Before the complaints · our little album</div>
+      <div class="memory-wall" style="margin-top:28px">
+        <h3>Exhibits A through G: my favourite memories</h3>
+        <div class="memory-grid">
+          <figure><img src="P1.jpg" alt="Memory 1"><figcaption>thehhehe ♡</figcaption></figure>
+          <figure><img src="P2.jpg" alt="Memory 2"><figcaption>meri cutu</figcaption></figure>
+          <figure><img src="P3.jpg" alt="Memory 3"><figcaption>my favourite view</figcaption></figure>
+          <figure><img src="P4.jpg" alt="Memory 4"><figcaption>i love us sm</figcaption></figure>
+          <figure><img src="P5.jpg" alt="Memory 5"><figcaption>the It couple</figcaption></figure>
+          <figure><img src="P6.jpg" alt="Memory 6"><figcaption>just us</figcaption></figure>
+          <figure><img src="P7.jpg" alt="Memory 7"><figcaption>one more for the album</figcaption></figure>
+        </div>
+      </div>
+      <div class="bottomrow" style="justify-content:center">
+        <button class="nav next" id="startPoem">Now, read my complaints →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet page" id="poem" aria-live="polite">
+    <div class="tape"></div><div class="margin-note">pass this back when you're done</div>
+    <div class="paper-content">
+      <div class="pagehead"><span class="kicker">English class · private note</span><span class="counter" id="counter">01 / 10</span></div>
+      <div class="locker-tag">Jhalak's locker · top secret</div>
+      <div class="note">
+        <div class="no" id="no">No. 01</div>
+        <div class="line" id="line">I hate the way you make me smile even when I'm trying so hard not to.</div>
+        <div class="margin-scribble" id="scribble">— this is getting ridiculous</div>
+      </div>
+      <figure class="snapshot">
+        <img id="memoryPhoto" src="P1.jpg" alt="A favourite photo of Daksh and Jhalak">
+        <figcaption id="memoryCaption">just us ♡</figcaption>
+      </figure>
+      <div class="teacher-mark" id="mark">* underlined for emphasis</div>
+      <div class="bottomrow">
+        <button class="nav" id="back">← Previous</button>
+        <div class="dots" id="dots"></div>
+        <button class="nav next" id="forward">Next note →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet page ending" id="end">
+    <div class="tape"></div>
+    <div class="paper-content">
+      <div class="kicker">The last page · don't lose this one</div>
+      <h2>I hate that after all these complaints, you're still the person I'd choose to sit next to every single day.</h2>
+      <p class="hand">And I hate that I can't hate you. Not even a little.</p>
+      <div class="locker"><div class="locker-note">meri cutu ♡<br>— Daksh</div></div>
+      <div class="signature">Love, your Dakshu ♡</div>
+      <button class="nav" id="again">Read my complaints again ↺</button>
+    </div>
+  </section>
+  <div class="footer">A VERY UNOFFICIAL LOVE NOTE · PLEASE DON'T SHOW THE TEACHER</div>
+</div>
+<script>
+const entries=[
+["I hate the way you make me smile even when I'm trying so hard not to.","— meri ghonchu, I'm supposed to be annoyed","the evidence is overwhelming"],
+["I hate how one message from you can turn my entire day around.","— who gave you that kind of power, meri cutu?","highly suspicious behaviour"],
+["I hate how you manage to distract me without even being here.","— honestly, focus is no longer an option","case noted"],
+["I hate how you can be my favourite person, my home, my safe place.","— talent, I guess","this one is undeniable"],
+["I hate how I remember the tiniest things you say.","— even the things you probably forgot saying","marked important"],
+["I hate how your happiness matters to me as much as my own.","— don't let this go to your head, ghonchu","(it already has)"],
+["I hate how I never seem to run out of things to tell you.","— even when I have absolutely nothing to say","conversation skills: suspiciously good"],
+["I hate how I miss you before I've even properly said goodbye.","— five minutes apart is apparently too much","dramatic? maybe."],
+["I hate how ordinary days become stories I want to keep just because you're in them.","— you make the little things matter","keep this one"],
+["I hate that somewhere between all your nonsense and all our little moments, you became my favourite person.","— and I wouldn't have it any other way, Jhalak","there. I said it."]
+];
+let current=0;
+const poem=document.getElementById('poem'),end=document.getElementById('end'),cover=document.getElementById('cover'),photos=document.getElementById('photos');
+const dots=document.getElementById('dots');
+entries.forEach((_,i)=>{let d=document.createElement('button');d.className='dot';d.setAttribute('aria-label','Open note '+(i+1));d.onclick=()=>render(i);dots.appendChild(d)});
+function render(i){current=i;document.getElementById('no').textContent='No. '+String(i+1).padStart(2,'0');document.getElementById('counter').textContent=String(i+1).padStart(2,'0')+' / 10';document.getElementById('line').textContent=entries[i][0];document.getElementById('scribble').textContent=entries[i][1];document.getElementById('mark').textContent='* '+entries[i][2];
+const photoIndex=i%7+1;
+document.getElementById('memoryPhoto').src='P'+photoIndex+'.jpg';
+document.getElementById('memoryCaption').textContent=['a little piece of us ♡','meri cutu, caught smiling','my favourite view','school-day evidence','partners in crime','just us, being us','one more for the album'][photoIndex-1];
+[...dots.children].forEach((d,j)=>d.classList.toggle('on',i===j));document.getElementById('back').style.visibility=i===0?'hidden':'visible';document.getElementById('forward').textContent=i===9?'The last page →':'Next note →';poem.classList.add('active');photos.classList.remove('active');end.classList.remove('active')}
+document.getElementById('open').onclick=()=>{cover.classList.add('hidden');photos.classList.add('active');window.scrollTo({top:0,behavior:'smooth'})};
+document.getElementById('startPoem').onclick=()=>render(0);
+document.getElementById('back').onclick=()=>render(Math.max(0,current-1));
+document.getElementById('forward').onclick=()=>{if(current===9){poem.classList.remove('active');photos.classList.remove('active');end.classList.add('active')}else render(current+1)};
+document.getElementById('again').onclick=()=>{end.classList.remove('active');render(0);window.scrollTo({top:0,behavior:'smooth'})};
+const song=document.getElementById('song'),musicBtn=document.getElementById('musicBtn');
+musicBtn.onclick=()=>{if(song.paused){song.play().then(()=>musicBtn.textContent='♫ Pause song').catch(()=>musicBtn.textContent='♫ Add song.mp3')}else{song.pause();musicBtn.textContent='♫ Play our song'}};
+song.onpause=()=>musicBtn.textContent='♫ Play our song';song.onplay=()=>musicBtn.textContent='♫ Pause song';
+</script>
+</body>
+</html>
